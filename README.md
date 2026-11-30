@@ -9,6 +9,8 @@
 
 零依赖、纯本地、约 3 分钟装完。支持 WorkBuddy / Claude Desktop / Cursor / Windsurf / Trae。
 
+**[⬇ 下载最新版 zip](https://github.com/wdw0225-del/strava-connector/releases/latest)** · 解压后双击安装入口，照着向导走。只想看代码就 `git clone`。
+
 > 包名、命令、数据目录统一叫 `strava-mcp`（它本身就是个 MCP 服务器），仓库名用 `strava-connector` 只是为了对外好认。下面所有命令以 `strava-mcp` 为准。
 
 ---
