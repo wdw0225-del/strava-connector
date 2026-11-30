@@ -1,0 +1,48 @@
+{
+  "name": "strava-mcp",
+  "version": "1.0.0",
+  "description": "Strava MCP 连接器：让你的 AI 助手直接读懂你的训练数据。零依赖，一条命令装好。",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "strava-mcp": "bin/strava-mcp.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "server.js",
+    "install.sh",
+    "install.cmd",
+    "README.md",
+    "QUICKSTART.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node bin/strava-mcp.js setup",
+    "doctor": "node bin/strava-mcp.js doctor",
+    "test": "node test/run.js"
+  },
+  "keywords": [
+    "strava",
+    "mcp",
+    "model-context-protocol",
+    "cycling",
+    "running",
+    "training",
+    "fitness"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wdw0225-del/strava-connector.git"
+  },
+  "homepage": "https://github.com/wdw0225-del/strava-connector#readme",
+  "bugs": {
+    "url": "https://github.com/wdw0225-del/strava-connector/issues"
+  }
+}

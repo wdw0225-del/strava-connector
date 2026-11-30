@@ -1,0 +1,13 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# 本地凭据与 token —— 绝对不能提交，也不该出现在分发压缩包里
+config.json
+tokens.json
+.data/
+*.bak-*
+
+# 导出物
+重复清单*.csv
